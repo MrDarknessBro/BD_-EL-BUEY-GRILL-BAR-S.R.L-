@@ -30,10 +30,10 @@ La operación del restaurante abarca consumo en salón, delivery y recojo, invol
 
 ## Vista previa del dashboard
 
-<img width="1116" height="876" alt="image" src="https://github.com/user-attachments/assets/5d0833d0-abac-48cf-a9ad-46468f578a5e" />
-<img width="1117" height="663" alt="image" src="https://github.com/user-attachments/assets/851a61d6-63b8-4c61-ab5b-f969db5d69c7" />
-<img width="1116" height="715" alt="image" src="https://github.com/user-attachments/assets/63e0806b-ae4b-4f5a-8916-0810852c3d84" />
-<img width="1150" height="780" alt="image" src="https://github.com/user-attachments/assets/b14a5d6b-5e1c-4f1d-80ad-cbc37e88be3e" />
+<img width="1470" height="826" alt="image" src="https://github.com/user-attachments/assets/903b106c-92a9-4ae9-8e37-c38e624944cc" />
+<img width="1470" height="826" alt="image" src="https://github.com/user-attachments/assets/735f4517-9d4b-4d33-98b1-b06ebb8ee950" />
+<img width="1471" height="817" alt="image" src="https://github.com/user-attachments/assets/43a71d8f-62f6-429e-bcf7-8f3cf0c31785" />
+<img width="1471" height="825" alt="image" src="https://github.com/user-attachments/assets/76458409-1e0c-49e5-a3d1-caa8ef2f3626" />
 
 ---
 
